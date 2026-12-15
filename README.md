@@ -2,7 +2,7 @@
 
 **[Run the model in your browser](https://elevation9184.github.io/investigative-reliability/)**
 
-How much can two investigations diverge when they start with the same evidence? P08 gives two independently adjustable tracks the same synthetic clinical record. It shows how weighting competing explanations, counting repeated findings, taking independent challenge on board, and feeding confidence back into the process can change the result.
+How much can two investigations diverge when they start with the same evidence? P08 gives two independently adjustable tracks for the same synthetic clinical record. It shows how weighting competing explanations, counting repeated findings, taking independent challenge on board, and feeding confidence back into the process can change the result.
 
 ## Try it
 
